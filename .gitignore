@@ -1,0 +1,9 @@
+*.o
+*.d
+sensorhub
+build/
+debian/.debhelper/
+debian/sensorhub/
+debian/files
+debian/*.substvars
+debian/debhelper-build-stamp

@@ -1,0 +1,9 @@
+# sensorhubd.service: run SensorHub as a system service.
+# Install: /lib/systemd/system/sensorhubd.service (the Debian package does it for you),
+# then: systemctl daemon-reload && systemctl enable --now sensorhubd
+# TODO:
+#  [Unit]     Description=, After=
+#  [Service]  Type=simple, ExecStart=/usr/bin/sensorhub --daemon ..., Restart=on-failure,
+#             RuntimeDirectory=sensorhub (creates /run/sensorhub for the socket),
+#             DynamicUser=yes, and sandboxing options (see man systemd.exec)
+#  [Install]  WantedBy=multi-user.target
